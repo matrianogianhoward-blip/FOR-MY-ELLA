@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171329">
+<title>To the Girl I'll Keep Choosing</title>
+<style>
+:root{--ink:#211b35;--night:#171329;--plum:#34264d;--lav:#b9a8d8;--paper:#f5efe6;--muted:#bdb4c9;--gold:#d9bd8a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--paper);font-family:Georgia,'Times New Roman',serif;line-height:1.75}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:48px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#403253 0%,#211b35 48%,#12101f 100%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #b9a8d833;border-radius:50%;width: min(78vw,650px);aspect-ratio:1;animation:turn 70s linear infinite}
+.hero:after{width:min(94vw,790px);animation-direction:reverse;opacity:.45}
+@keyframes turn{to{transform:rotate(360deg)}}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#f5efe6 1px,transparent 1.5px),radial-gradient(#b9a8d8 1px,transparent 1.5px);background-size:83px 91px,137px 119px;background-position:12px 8px,43px 37px;opacity:.28}
+.hero-inner{position:relative;z-index:1;max-width:720px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1{font-weight:normal;font-size:clamp(2.7rem,8vw,5.7rem);line-height:1.05;margin:24px 0;color:#f7f0e8}
+.subtitle{font-style:italic;color:#d4c8dc;font-size:clamp(1rem,2.6vw,1.25rem);max-width:520px;margin:0 auto 34px}
+.open-btn{border:1px solid var(--gold);background:transparent;color:var(--paper);padding:13px 25px;letter-spacing:.12em;text-transform:uppercase;font:11px Arial,sans-serif;cursor:pointer;transition:.25s}
+.open-btn:hover{background:var(--gold);color:var(--night)}
+.scroll-note{margin-top:32px;color:#aaa0b7;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+main{max-width:760px;margin:auto;padding:20px 24px 90px}
+.chapter{padding:82px 0 58px;border-bottom:1px solid #ffffff1c;opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.chapter.show{opacity:1;transform:none}
+.number{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+h2{font-weight:normal;font-size:clamp(2rem,5vw,3rem);line-height:1.2;margin:13px 0 24px;color:#f4e9df}
+p{font-size:1.08rem;color:#ded5df;margin:0 0 18px}
+.italic{font-style:italic;color:#c8b8d9}
+.quote{margin:35px 0;padding:18px 22px;border-left:1px solid var(--gold);font-style:italic;font-size:1.25rem;color:#e8d8c4}
+.paper{background:var(--paper);color:var(--ink);padding:clamp(25px,6vw,52px);margin:32px 0;box-shadow:0 18px 50px #0005;position:relative}
+.paper p{color:#3c3447;font-size:1.04rem}
+.paper .sign{font-style:italic;color:#705a83;margin-top:28px}
+footer{text-align:center;padding:65px 20px 80px;color:#a99eb8}
+footer .end{font-size:clamp(1.6rem,4vw,2.5rem);font-style:italic;color:#eee2d8;line-height:1.35;max-width:650px;margin:0 auto 20px}
+.small{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+a{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="top">
+ <div class="stars"></div>
+ <div class="hero-inner">
+  <div class="eyebrow">A little book for Ella · 2026 and beyond</div>
+  <h1>To the Girl<br>I'll Keep Choosing</h1>
+  <p class="subtitle">An unfinished story, written with patience, tenderness, and the hope of growing together.</p>
+  <button class="open-btn" onclick="document.getElementById('begin').scrollIntoView({behavior:'smooth'})">Open our little book</button>
+  <div class="scroll-note">A few pages from my heart</div>
+ </div>
+</section>
+<main>
+<section class="chapter" id="begin">
+ <div class="number">Prologue · Before the next chapter</div>
+ <h2>Dear Ella,</h2>
+ <p>As this year comes to an end, I wanted to leave you with something more than a simple greeting or another message. I wanted to make a little place where I could put some of the things I don't always know how to say.</p>
+ <p>Maybe these pages won't capture every moment, and maybe the words won't be perfect. But they're sincere. They're here to remind you that having you in my life has made this year mean something in a way I never expected.</p>
+ <div class="quote">Some stories are not measured by how perfectly they unfold, but by how willingly two people keep writing them.</div>
+</section>
+<section class="chapter">
+ <div class="number">Chapter I · What I see in you</div>
+ <h2>More than the little things</h2>
+ <p>There are so many things I appreciate about you, Ella. I admire the way you think, the way you see things from different perspectives, and the way you let me understand parts of you that aren't always easy to share.</p>
+ <p>I appreciate your honesty, your thoughts, your quiet efforts, and even the little things you might not notice about yourself. I hope you never feel that you have to be perfect to be appreciated. You deserve to be understood as you are, not only on your brightest days.</p>
+</section>
+<section class="chapter">
+ <div class="number">Chapter II · What we're learning</div>
+ <h2>Growing, not just staying</h2>
+ <p>I know that caring for each other isn't only about the sweet moments. It's also about listening when things are difficult, being honest when something needs to be said, and learning how to understand each other better.</p>
+ <p>I hope we keep making room for each other's growth. We won't always have every answer, and we may not get everything right on the first try. What matters is that we keep choosing patience, respect, and communication while we figure things out.</p>
+ <div class="quote">I don't want us to simply count the years. I want us to make the years count by how we grow through them.</div>
+</section>
+<section class="chapter">
+ <div class="number">Chapter III · The days ahead</div>
+ <h2>For every version of tomorrow</h2>
+ <p>When I think about 2027, I don't expect every day to be easy or every plan to happen exactly as we imagine. I just hope we get more chances to learn, laugh, encourage each other, and create memories worth keeping.</p>
+ <p>I hope we celebrate each other's small victories. I hope we remind each other to rest when life gets busy. I hope we become people who can look back and recognize how much we've learned—not because everything was perfect, but because we kept putting care into what we share.</p>
+</section>
+<section class="chapter">
+ <div class="number">Epilogue · A letter to the future</div>
+ <h2>If you ever read this again…</h2>
+ <div class="paper">
+  <p>Dear Ella,</p>
+  <p>If you're reading this sometime in the future, I hope life has been kind to you. I hope you've reached some of the dreams you once talked about, discovered new ones, and become even more confident in the person you're becoming.</p>
+  <p>And if life has been difficult, I hope you remember that you don't have to carry every burden alone. I hope you always find people and places where you feel safe to be honest, to pause, and to begin again.</p>
+  <p>Thank you for being part of my 2026. Thank you for the conversations, the lessons, the laughter, and the chance to know you more deeply. I can't promise that I'll know exactly what tomorrow holds, but I can promise to keep showing up with sincerity, to listen, and to keep learning how to love with care.</p>
+  <p>Here's to the pages we haven't written yet. May we fill them with kindness, courage, understanding, and memories we'll be glad to revisit.</p>
+  <p class="sign">With all my sincerity,<br>Someone who keeps choosing you.</p>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="end">“The best part of the story is that it is still being written.”</div>
+ <div class="small">End of the page · Not the story</div>
+ <p style="font-size:.9rem;margin-top:28px">Made with care, for Ella.</p>
+ <a href="#top" class="small">Back to the beginning ↑</a>
+</footer>
+<script>
+const chapters=document.querySelectorAll('.chapter');
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+chapters.forEach(chapter=>observer.observe(chapter));
+</script>
+</body>
+</html>
